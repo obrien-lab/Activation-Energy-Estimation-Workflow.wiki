@@ -5,7 +5,7 @@ This script is used to predict the trimer structure by using the all-atom monome
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | [`Amber (16+)`](http://ambermd.org/)<br>[`SymmDock`](http://bioinfo3d.cs.tau.ac.il/SymmDock) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/activation-energy-estimation-workflow/-/blob/master/docking/trimerization.py).
+Source code can be found [here](../blob/master/docking/trimerization.py).
 
 ```mermaid
 graph TD;

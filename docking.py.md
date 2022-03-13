@@ -7,12 +7,8 @@ This script is used to predict the protein-reactant complex structure by using t
 
 Source code can be found [here](../blob/master/docking/docking.py).
 
-```mermaid
-graph TD;
-  A[All-atom protein structure] -->|One-by-one ligand docking| B(Raw protein-reactant complex)
-  B-->|Refine protein-reactant complex by classic MD| C(Refined protein-reactant complex)
-  C-->|Refine protein-reactant complex by QM/MM| D[Final protein-reactant complex]
-```
+![workflow](https://mermaid.ink/svg/pako:eNqNkE9Lw0AQR7_KMKcWunhPQWgbvQWxemt6mO5O0sX9EzYTNDT97m7QHive5vB-b-BdUEfDWGCbqDvDe7muA8DmsHFOkUQPXYrCNkAvadAyJD6CUo_TS2B1GlUMDM62FAyYqD9saCfYLvb0edupxKSFgoCOvnP8tZz921mx58bm-T0QTiNoR31vNVTlBLvFz8D8rd79U_1aPVTVBOXh2QZyd9EjrtBz8mRNjnSZP9QoZ_ZcY5FPww0NTmqswzWjQ2dI-MlYiQmLhlzPK6RB4tsYNBa5Id-g0lJu7n-p6ze9C4sU)
+
 **Figure 1**. Workflow diagram
 
 #### 2. Syntax

@@ -5,7 +5,7 @@ This script is used to predict the protein-reactant complex structure by using t
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | None | [`Amber (16+)`](http://ambermd.org/)<br>[`Autodock vina`](http://vina.scripps.edu/)<br>[`Autodock Tools`](http://autodock.scripps.edu/resources/adt) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/activation-energy-estimation-workflow/-/blob/master/docking/docking.py).
+Source code can be found [here](../blob/master/docking/docking.py).
 
 ```mermaid
 graph TD;

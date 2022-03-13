@@ -5,7 +5,7 @@ This script automatically extends the umbrella sampling time for a finished ![eq
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | None | [`Amber (16+)`](http://ambermd.org/)<br>[`wham`](http://membrane.urmc.rochester.edu/?page_id=126) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/activation-energy-estimation-workflow/-/blob/master/umbrella_sampling/run_ess_us_restart.py).
+Source code can be found [here](../blob/master/umbrella_sampling/run_ess_us_restart.py).
 
 #### 2. Syntax
 ```bash

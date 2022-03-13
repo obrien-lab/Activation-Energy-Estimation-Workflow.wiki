@@ -7,12 +7,8 @@ This script is used to run umbrella sampling on the given reaction coordinates i
 
 Source code can be found [here](https://git.psu.edu/yuj179/activation-energy-estimation-workflow/-/blob/master/umbrella_sampling/run_ess_us.py).
 
-```mermaid
-graph TD;
-  A[Protein-reactant complex] -->|QM/MM energy minimizations| B(Initial structure for each umbrella window)
-  B-->|QM/MM umbrella sampling| C(Time serials of reaction coordinates)
-  C-->|WHAM| D[Activation free energy barrier height]
-```
+![workflow](https://mermaid.ink/svg/pako:eNpFkMFKw0AQhl9l2FOFFu8RhLYR9BBQLHhoephmJ8lAdrdMJtba9N2dBqu3gfn5_m_m7KrkyWWuETy0sMkfygiw3L5KUuK4EMJKMSpUKRw6-trBYvE4vhX3RQEUSZoTBI4c-BuVU-xHWM1eIitjB73KUOkgBHUSMFALQ9gLdR3CkaNPx7tr2eqf-Lfu0do4NiOsZxsOBD2JIXtINUxK1mVKSTxHVOon0PoK-nheFiPk26VlPicnqIXoJrtHESaBlrhpdefmLpAEZG8vOF8hpdOWApUus9FTjUOnpSvjxaLDwVvZk2dN4rLafGjucND0foqVy-xcuoVyRvto-E1dfgCSGn40)
+
 **Figure 1**. Workflow diagram
 
 #### 2. Syntax

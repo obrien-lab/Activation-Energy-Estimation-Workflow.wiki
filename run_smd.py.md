@@ -7,12 +7,8 @@ This script is used to run ASMD simulations[[1]](#1) for a given protein-reactan
 
 Source code can be found [here](../blob/master/smd/run_smd.py).
 
-```mermaid
-graph TD;
-  A[Protein-reactant complex] -->|Pre-processing MD| B(Starting structure for ASMD simulation)
-  B-->|ASMD simulations| C(Non-equilibrium pulling work)
-  C-->|Jarzynski equality| D[PMF of the pulling process]
-```
+![workflow](https://mermaid.ink/svg/pako:eNpdkE1Ow0AMRq9izapIzQWChNQ2sEAKihR2TRdm4rSjzk_weASh6d2ZoMKCnS2_78n2RenQkyrVkXE8wWt133mAzb7hIGR8wYRa0Avo4EZLnwcoioe5YSpGDppiNP4IdTXDdtUKsixtFE5aEhMMgWHT1hVE45JFMcHfLf7tIvk3iDPsVi_BF_SejDVvbJKDMVm7KD8Cn3-SuyX5jPw1-Xg2kFm0RqYZqn1TP0EYQE70F7vteFBr5Ygdmj5felk8ncqco06VuexpwGSlU52_ZjSNPQo99kYCq3JAG2mtMEloJ69Vma-jX6gymB_nbtT1G4O2dWI)
+
 **Figure 1**. Workflow diagram
 
 #### 2. Syntax

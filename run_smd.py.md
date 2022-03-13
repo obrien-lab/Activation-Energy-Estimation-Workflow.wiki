@@ -1,9 +1,5 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
-This script is used to run ASMD simulations<sup>\[</sup>[^1]<sup>\]</sup> for a given protein-reactant complex to estimate the binding affinity $`\Delta G_{\text{bind}}`$.
+This script is used to run ASMD simulations[[1]](#1) for a given protein-reactant complex to estimate the binding affinity ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G_{\text{bind}}).
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -62,4 +58,7 @@ cpptraj_exec = cpptraj
 The ASMD tutorial can be found [here](https://ambermd.org/tutorials/advanced/tutorial26/index.htm).
 
 #### 6. References
-[^1]: Ozer, G., Valeev, E. F., Quirk, S., & Hernandez, R. (2010). Adaptive steered molecular dynamics of the long-distance unfolding of neuropeptide y. Journal of chemical theory and computation, 6(10), 3026-3038. https://doi.org/10.1021/ct100320g
+
+<a id="1">[1]</a>: Ozer, G., Valeev, E. F., Quirk, S., & Hernandez, R. (2010). Adaptive steered molecular dynamics of the long-distance unfolding of neuropeptide y. Journal of chemical theory and computation, 6(10), 3026-3038. https://doi.org/10.1021/ct100320g
+
+

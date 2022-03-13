@@ -1,7 +1,3 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
 This script automatically runs the workflow (see Fig. 1) for estimating the activation free energy barrier height and the substrate binding affinity for a coarse-grained protein structure.
 
@@ -123,3 +119,5 @@ pull_prot_mask_2 = residue 402 and name CA
 smd_steps_per_stage = 200000
 cpptraj_exec = cpptraj
 ```
+
+

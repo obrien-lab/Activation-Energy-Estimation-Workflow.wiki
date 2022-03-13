@@ -1,7 +1,3 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
 This script is used to predict the trimer structure by using the all-atom monomer structure for CAT-III.
 
@@ -40,3 +36,5 @@ The entire trimerization procedure for CAT III could be described as:
 (3) If the prediction succeeded, the best candidate will be obtained and the trimer interface will be refined by running targeted energy minimizations in vacuum for 2000 steps, where a RMSD restraint on the trimer interface region towards the corresponding native structure with a force constant 10 kcal/mol/Å<sup>2</sup> are applied. 
 
 (4) The final refined trimer structure is obtained after running a series of MD simulations in a water box: First, run energy minimizations for 2000 steps with all Cα positions restrained using a force constant 10 kcal/mol/Å<sup>2</sup>; Second, heat the system to 310 K in NVT ensemble with all Cα positions restrained using a force constant 10 kcal/mol/Å<sup>2</sup>; Third, equilibrate the system at 310 K in the NPT ensemble for 0.5 ns with all Cα positions restrained using a force constant 5 kcal/mol/Å<sup>2</sup>; Finally, run energy minimizations again for 500 steps with all Cα positions restrained using a force constant 10 kcal/mol/Å<sup>2</sup>. The reason that we make Cα positions restrained during the refinement is that we want to keep the Cα trace as close to the CG structure as possible.
+
+

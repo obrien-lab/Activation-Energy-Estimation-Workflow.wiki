@@ -1,7 +1,3 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
 This script automatically runs the workflow (see Fig. 1) to predict the protein-reactant complex structure for a coarse-grained protein structure.
 
@@ -68,3 +64,5 @@ temp_seq_file = ../../../../setup/temp_seq.dat
 qm_mask =  (:NPH@C11,H14,H15,C10,H13,C9,H11,O3,H12,C8,H9,O2,H10,C7,H8,O4,N2,C1,H1,C2,H2,C3,H3,H4,C4,C6,H7,C5,O1,N1,H5,H6) | (:THF@C7,C8,H8,C9,H9,C12,C11,H11,C10,H10,N2,H12,C13,H13,H14,C14,C19,H19,H20,N7,H18,C18,C15,N3,H21,C16,O4,N4,H15,C17,N6,N5,H16,H17) | (:27 & (!@C,N,O,CA,H,HA))
 qm_charge = 0
 ```
+
+

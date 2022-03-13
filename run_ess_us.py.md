@@ -1,9 +1,5 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
-This script is used to run umbrella sampling on the given reaction coordinates in conjunction with the QM/MM simulation technique for activation free energy barrier height ($`\Delta G^{\ddagger}`$) estimation.
+This script is used to run umbrella sampling on the given reaction coordinates in conjunction with the QM/MM simulation technique for activation free energy barrier height (![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger})) estimation.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -61,9 +57,9 @@ force_constant = 250.0000
 wham_exec = $SOFTWARE_HOME/aa_software/wham/wham/wham
 wham_rc_interval = 0.0200
 ```
-The `reaction_coordinate` defines the reaction coordinate (RC) $`\xi = d(\text{:ACO@C22},\ \text{:ACO@S1}) - d(\text{:CLM@O1},\ \text{:ACO@C22})`$, where $`d()`$ is the distance between two atoms; $`d(\text{:ACO@C22},\ \text{:ACO@S1})`$ is the distance between two atoms where the bond between them breaks and $`d(\text{:CLM@O1},\ \text{:ACO@C22})`$ is the distance between two atoms where the bond between them forms.
+The `reaction_coordinate` defines the reaction coordinate (RC) ![equation](https://latex.codecogs.com/svg.image?\inline&space;\xi&space;=&space;d(\text{:ACO@C22},\&space;\text{:ACO@S1})&space;-&space;d(\text{:CLM@O1},\&space;\text{:ACO@C22})), where ![equation](https://latex.codecogs.com/svg.image?\inline&space;d()) is the distance between two atoms; ![equation](https://latex.codecogs.com/svg.image?\inline&space;d(\text{:ACO@C22},\&space;\text{:ACO@S1})) is the distance between two atoms where the bond between them breaks and ![equation](https://latex.codecogs.com/svg.image?\inline&space;d(\text{:CLM@O1},\&space;\text{:ACO@C22})) is the distance between two atoms where the bond between them forms.
 
-- To run the entire workflow for *E.coli* ribosome to estimate the $`\Delta G^{\ddagger}`$ of peptidyl transfer reaction in PTC with an external force applied on the P-site amino acid residue:
+- To run the entire workflow for *E.coli* ribosome to estimate the ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger}) of peptidyl transfer reaction in PTC with an external force applied on the P-site amino acid residue:
 ```
 top = setup/trun_ribo_ref.prmtop
 reactant_cor = setup/trun_ribo_ref.ncrst
@@ -86,8 +82,12 @@ The `extra_restraint` defines the external force. The entire cropped ribosome ar
 - The output `PMF.dat` contains "RCs PMF 95%CI" in each line.
 
 #### 5. Basic theory
-The QM region (including ligands and catalytic residues) is simulated using the third-order density functional tight binding (DFTB3) Hamiltonian<sup>\[</sup>[^1]<sup>\]</sup> with [3ob-3-1 parameter set](https://www.dftb.org/parameters/download/3ob/3ob-3-1-cc/). The MM region is simulated using ff14SB protein force field<sup>\[</sup>[^2]<sup>\]</sup>. The QM/MM interface is built by inserting explicit link atoms. The interaction on QM/MM interface is estimated using the electrostatic embedding scheme. Particle Mesh Ewald (PME) method is used to calculate the long-range electrostatic interactions with a 10-Å cutoff. The NPT ensemble simulations are performed at the given temperature and 1 bar pressure via the Langevin dynamics (the collision frequency is 1.0 ps<sup>-1</sup>), with a coupling constant of 0.2 ps for both parameters. The SHAKE algorithm is applied to the bonds involving hydrogen in the MM region and no constraints are applied in the QM region to enable the proton transfer. The MD integration timestep is set as 1 fs. 
+The QM region (including ligands and catalytic residues) is simulated using the third-order density functional tight binding (DFTB3) Hamiltonian[[1]](#1) with [3ob-3-1 parameter set](https://www.dftb.org/parameters/download/3ob/3ob-3-1-cc/). The MM region is simulated using ff14SB protein force field[[2]](#2). The QM/MM interface is built by inserting explicit link atoms. The interaction on QM/MM interface is estimated using the electrostatic embedding scheme. Particle Mesh Ewald (PME) method is used to calculate the long-range electrostatic interactions with a 10-Å cutoff. The NPT ensemble simulations are performed at the given temperature and 1 bar pressure via the Langevin dynamics (the collision frequency is 1.0 ps<sup>-1</sup>), with a coupling constant of 0.2 ps for both parameters. The SHAKE algorithm is applied to the bonds involving hydrogen in the MM region and no constraints are applied in the QM region to enable the proton transfer. The MD integration timestep is set as 1 fs. 
 
 #### 6. References
-[^1]: Gaus, M., Cui, Q., & Elstner, M. (2011). DFTB3: extension of the self-consistent-charge density-functional tight-binding method (SCC-DFTB). Journal of chemical theory and computation, 7(4), 931-948. https://doi.org/10.1021/ct100684s
-[^2]: Maier, J. A., Martinez, C., Kasavajhala, K., Wickstrom, L., Hauser, K. E., & Simmerling, C. (2015). ff14SB: improving the accuracy of protein side chain and backbone parameters from ff99SB. Journal of chemical theory and computation, 11(8), 3696-3713. https://doi.org/10.1021/acs.jctc.5b00255
+
+<a id="1">[1]</a>: Gaus, M., Cui, Q., & Elstner, M. (2011). DFTB3: extension of the self-consistent-charge density-functional tight-binding method (SCC-DFTB). Journal of chemical theory and computation, 7(4), 931-948. https://doi.org/10.1021/ct100684s
+
+<a id="2">[2]</a>: Maier, J. A., Martinez, C., Kasavajhala, K., Wickstrom, L., Hauser, K. E., & Simmerling, C. (2015). ff14SB: improving the accuracy of protein side chain and backbone parameters from ff99SB. Journal of chemical theory and computation, 11(8), 3696-3713. https://doi.org/10.1021/acs.jctc.5b00255
+
+

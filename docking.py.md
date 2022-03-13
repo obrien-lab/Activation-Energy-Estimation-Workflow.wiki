@@ -1,7 +1,3 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
 This script is used to predict the protein-reactant complex structure by using the all-atom protein structure and the reactant binding information.
 
@@ -63,3 +59,5 @@ temperature = 310.00
 After the all-atom structure of the monomer or multimer isrefined, the structure is then used to predict the ligand-binding poses using AutoDock vina. The docking boxes are set as the minimum box that covers each ligand presented in the crystal structure. The best binding pose (highest score) of each ligand is used to build the protein-ligand complex structure. 
 
 The complex structure is then refined by running the following MD simulations: First, solvate the complex in TIP3P water molecules and neutralization ions; Second, run energy minimizations for 2000 steps with all Cα positions restrained using a force constant 100 kcal/mol/Å<sup>2</sup>, followed by running energy minimizations for 2000 steps with all Cα positions restrained using a force constant 5 kcal/mol/Å<sup>2</sup>; Third, heat the system to 310 K in the NVT ensemble with all Cα positions restrained using a force constant 3 kcal/mol/Å<sup>2</sup> for 20 ps; Forth, equilibrate the system in the NPT ensemble with all Cα positions restrained using a force constant 1 kcal/mol/Å<sup>2</sup> for 200 ps. A few distance restraints between ligands and surrounding residues are added to force the orientation of ligands the most native-like. The distance restraints for refining the binding poses of the reactants are set as following: If the reactant is co-crystalized in the crystal structure, some of the representative interactions are chosen and the distances are restrained to the exact value; and if the reactant is not presented in any crystal structure, the possible interactions are obtained from literatures or inferred theoretically and the distances are restrained less than an expected value. The distance restraint force constant is stepwise increased to 500 kcal/mol/Å<sup>2</sup> in the first 100 ps and kept 500 kcal/mol/Å<sup>2</sup> in the later 100 ps; Finally, the refined complex structure is obtained after running a classical energy minimization for 2000 steps, followed by a QM/MM energy minimization for 5000 steps with the distance restraints between ligands and catalytic residues. The distance restraint force constant is stepwise increased to 10 kcal/mol/Å<sup>2</sup> in the first 2500 steps and kept 10 kcal/mol/Å<sup>2</sup> in the later 2500 steps.
+
+

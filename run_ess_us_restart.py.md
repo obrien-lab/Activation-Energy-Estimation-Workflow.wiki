@@ -1,9 +1,5 @@
-**Table of contents**
-
-[[_TOC_]]
-
 #### 1. Introduction
-This script automatically extends the umbrella sampling time for a finished $`\Delta G ^{\ddagger}`$ estimation workflow.
+This script automatically extends the umbrella sampling time for a finished ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G&space;^{\ddagger}) estimation workflow.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -19,3 +15,5 @@ run_ess_us_restart.py
 ```
 #### 3. Parameters in Control file
 The parameters are all the same with [`run_ess_us.py`](run_ess_us.py#3-parameters-in-control-file)
+
+

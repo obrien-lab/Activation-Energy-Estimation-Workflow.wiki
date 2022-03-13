@@ -7,15 +7,17 @@ This script is used to predict the trimer structure by using the all-atom monome
 
 Source code can be found [here](../blob/master/docking/trimerization.py).
 
-;```mermaid
-;graph TD;
-;  A[All-atom monomer structure] -->|Refine trimer interface in the monomer| B(Refined monomer structure)
-;  B-->|Predict trimer structure via SymmDock| C(All-atom trimer structure)
-;  C-->|Refine trimer interface in the trimer| D(Refined trimer structure)
-;  D-->|Refine entire trimer structure| E[Final trimer structure]
-;```
+<div style='display: none'>
+```mermaid
+graph TD;
+  A[All-atom monomer structure] -->|Refine trimer interface in the monomer| B(Refined monomer structure)
+  B-->|Predict trimer structure via SymmDock| C(All-atom trimer structure)
+  C-->|Refine trimer interface in the trimer| D(Refined trimer structure)
+  D-->|Refine entire trimer structure| E[Final trimer structure]
+```
+</div>
 
-https://mermaid.ink/svg/pako:eNqNkc9uwjAMh1_F8gkk-gKdNAkIO6OxG-FgJe6Ilj8ouEiI8u5Lx1pN6w67WfaXzz85NzTJMtb4nul0hDf1pCPAcr_0viJJAUKKKXCGs-TWSJv5AFX13L1y4yKDZNcPXRTODRkuFciRh1cdrGYP0k5F837TqpdtM1tnZLCNBFwcwe4agkrmo4P1bEz1m_xyrf8R7NHvQI25_lSpHyqO4jJPuA42-xcXyU8mB1xgaQRythz21vs0luWBNdaltNxQ60WjjveCtidLwhvrJGWsG_JnXiC1knbXaLAuVh4g5aj8U_im7p-GwJ87
+![workflow](https://mermaid.ink/svg/pako:eNqNkc9uwjAMh1_F8gkk-gKdNAkIO6OxG-FgJe6Ilj8ouEiI8u5Lx1pN6w67WfaXzz85NzTJMtb4nul0hDf1pCPAcr_0viJJAUKKKXCGs-TWSJv5AFX13L1y4yKDZNcPXRTODRkuFciRh1cdrGYP0k5F837TqpdtM1tnZLCNBFwcwe4agkrmo4P1bEz1m_xyrf8R7NHvQI25_lSpHyqO4jJPuA42-xcXyU8mB1xgaQRythz21vs0luWBNdaltNxQ60WjjveCtidLwhvrJGWsG_JnXiC1knbXaLAuVh4g5aj8U_im7p-GwJ87)
 
 **Figure 1**. Workflow diagram
 

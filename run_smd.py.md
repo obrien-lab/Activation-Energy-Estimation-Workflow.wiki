@@ -5,7 +5,7 @@ This script is used to run ASMD simulations[[1]](#1) for a given protein-reactan
 | ------ | ------ | ------ |
 | [`mdtraj`](http://mdtraj.org/) | None | [`Amber (16+)`](http://ambermd.org/) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/activation-energy-estimation-workflow/-/blob/master/smd/run_smd.py).
+Source code can be found [here](../blob/master/smd/run_smd.py).
 
 ```mermaid
 graph TD;

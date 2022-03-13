@@ -7,15 +7,8 @@ This script automatically runs the workflow (see Fig. 1) for estimating the acti
 
 Source code can be found [here](../blob/master/auto_backmap_docking_us_smd.py).
 
-```mermaid
-graph TD;
-  A[Coarse-grained protein structure] -->|Backmapping| B(All-atom monomer structure)
-  B-->|Trimerization, if needed| C(All-atom trimer structure)
-  B-->|Substrate docking| D(Protein-reactant complex)
-  C-->|Substrate docking| D
-  D-->|QM/MM umbrella sampling simulations| E[Activation free energy barrier height]
-  D-->|Adaptive steered molecular dynamics| F[Substrate binding affinity]
-```
+![workflow](https://mermaid.ink/svg/pako:eNp1kbtuwzAMRX-F0NQCMbq7QAHn0S1Ai2SLMzASHRPRw5Clom6Sfy_tPrK0myTec3lFnpUOhlSpjhG7FrbLx9oDVLtFwNhTIa_syUAXQyL20KeYdcqR9lAUT5c56pPDrmN_vMD8rrK2wBQcuOCDo3iT34-u8xHZRpYKf2Di4GfADXgiQ-YCixufJtFf-CYf5BUTgQn6NPVd3r18pSsioU7oE-jgOkvvE7b4DxuLy7H4un5YryG7QyRrEXoUWCTQs8t2ytlfYLWrdOK36QpNJALyFI8DHDBGlrAt8bFN-1_XymAnAMkviKLM0AVLWgwjmMGjYy2uz7tbsgN7M7bFpmHPadirmZIpOGQj-zmPxrVKLTmqVSlHQw1mm2pV-6tIc2fEZWU4hajKBm1PM4U5hc3gtSpllPQjWjLKYt236voJdl64MQ)
+
 **Figure 1**. Workflow diagram
 
 #### 2. Syntax

@@ -7,13 +7,8 @@ This script automatically runs the workflow (see Fig. 1) to predict the protein-
 
 Source code can be found [here](../blob/master/docking/auto_backmap_docking.py).
 
-```mermaid
-graph TD;
-  A[Coarse-grained protein structure] -->|Backmapping| B(All-atom monomer structure)
-  B-->|Trimerization, if needed| C(All-atom trimer structure)
-  B-->|Substrate docking| D[Protein-reactant complex]
-  C-->|Substrate docking| D
-```
+![workflow](https://mermaid.ink/svg/pako:eNp1kM1OwzAMgF_F8gmk9gWKhLS23JG227qDSdwtWhNHqSMB696ddIB2gZtlf5__LmjEMjZ4TBRPsOufhgCw2XdCaea6ZF1gCzGJsgswa8pGc-ID1PXz0pI5e4rRheMC7cNmmmpS8eAliOd0xx_Xru2q7JIrFfdJ6iRU4EYIzJbtAt3d1xv0l77NbyVLymDFnG9z-_3r93Z1YjJKQcGIjxO_H1at-0_DCssQT86W8y8rOqCe2POATQktj5QnHXAI14LmaIv-Yp1KwmakaeYKKatsP4LBpmzKv1DvqPzN_1DXL0UvfY0)
+
 **Figure 1**. Workflow diagram
 
 #### 2. Syntax

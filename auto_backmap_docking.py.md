@@ -3,7 +3,7 @@ This script automatically runs the workflow (see Fig. 1) to predict the protein-
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
-| [`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | [`backmap.py`](../../cg_simtk_protain_folding#6-backmapping-from-coarse-grained-model-to-all-atom-model)<br>[`trimerization.py`](./trimerization.py)<br>[`docking.py`](./docking.py) | [`Amber (16+)`](http://ambermd.org/)<br>[`Autodock vina`](http://vina.scripps.edu/)<br>[`Autodock Tools`](http://autodock.scripps.edu/resources/adt)<br>[`SymmDock`](http://bioinfo3d.cs.tau.ac.il/SymmDock) |
+| [`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | [`backmap.py`](../../cg_simtk_protein_folding#6-backmapping-from-coarse-grained-model-to-all-atom-model)<br>[`trimerization.py`](./trimerization.py)<br>[`docking.py`](./docking.py) | [`Amber (16+)`](http://ambermd.org/)<br>[`Autodock vina`](http://vina.scripps.edu/)<br>[`Autodock Tools`](http://autodock.scripps.edu/resources/adt)<br>[`SymmDock`](http://bioinfo3d.cs.tau.ac.il/SymmDock) |
 
 Source code can be found [here](../blob/master/docking/auto_backmap_docking.py).
 
